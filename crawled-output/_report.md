@@ -5,7 +5,7 @@
 | Root URL | https://help.salesforce.com/s/articleView?id=ind.admin_life_sciences.htm&type=5 |
 | Total pages | 2 |
 | Max depth | 3 |
-| Generated | 2026-11-15T10:16:49.260Z |
+| Generated | 2026-11-22T10:36:52.211Z |
 
 ## Pages by Depth
 
